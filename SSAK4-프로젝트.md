@@ -1,8 +1,7 @@
 Welcome to the SSAK4 wiki!
 
-<br>
 ## 프로젝트 소개
-서비스 이름 : 멍팟
+서비스 이름 : 멍팟 <br>
 서비스 소개 : 👍
 <br><br>
 
@@ -17,8 +16,8 @@ Welcome to the SSAK4 wiki!
 ## 해야할 것들
 - [ ] 이거랑
 - [ ] 이거
+<br>
 
-<br><br>
 ## 개발일지
 
 |주차|링크|
