@@ -36,7 +36,7 @@ Welcome to the SSAK4 wiki!
 |:---:|:---:|
 |1주차|[1주차 개발일지](https://github.com/Likelion-Inha-8/SSAK4/issues/7)|
 |2주차|[2주차 개발일지](https://github.com/Likelion-Inha-8/SSAK4/issues/10)|
-|3주차||
-|4주차||
+|3주차|[3주차 개발일지](https://github.com/Likelion-Inha-8/SSAK4/issues/14)|
+|4주차|[4주차 개발일지](https://github.com/Likelion-Inha-8/SSAK4/issues/23)|
 
 
